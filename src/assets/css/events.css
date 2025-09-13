@@ -1,0 +1,128 @@
+/* Background Section */
+.bg-dark-navy {
+  background: #0f172a;
+}
+
+/* Heading */
+.events-heading {
+  color: #f97316;
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* Event Card */
+.event-card {
+  background-color: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 6px 20px rgba(249, 115, 22, 0.5); /* orange glow */
+}
+
+/* Event Image */
+.event-img {
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 3px solid #f97316;
+}
+
+/* Titles & Text */
+.event-title {
+  color: #f97316;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.event-date {
+  color:#f97316;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.countdown {
+  color: #f97316;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.event-desc {
+  color: #f97316;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Button */
+.btn-pill {
+  background: black;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.btn-pill:hover {
+  background: #ffffff;
+  color: #f97316;
+  box-shadow: 0 0 12px rgba(249, 115, 22, 0.7);
+}
+
+/* Animations */
+.animate-card {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.slide-left {
+  animation: slideInLeft 1s ease forwards;
+}
+
+.slide-right {
+  animation: slideInRight 1s ease forwards;
+}
+
+/* Fade-up fallback */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide-in Animations */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

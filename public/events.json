@@ -1,0 +1,234 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Annual Science Symposium",
+      "date": "2023-10-15",
+      "time": "09:00 AM - 05:00 PM",
+      "venue": "Main Auditorium",
+      "description": "Join us for a day of scientific discovery and innovation. Featuring keynote speakers and student research presentations.",
+      "category": "Academic",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRpmcZHEynUdLlFe4aBURAZx2QJV88O6trRw&s"
+    },
+    {
+      "id": 2,
+      "name": "International Food Festival",
+      "date": "2023-09-25",
+      "time": "12:00 PM - 04:00 PM",
+      "venue": "University Quad",
+      "description": "Taste culinary delights from around the world prepared by our international student community.",
+      "category": "Cultural",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Inter-College Basketball Championship",
+      "date": "2023-11-05",
+      "time": "02:00 PM - 06:00 PM",
+      "venue": "Sports Complex",
+      "description": "Cheer for your college team in the annual basketball championship finals.",
+      "category": "Sports",
+      "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Computer Science Department Open House",
+      "date": "2023-10-08",
+      "time": "10:00 AM - 02:00 PM",
+      "venue": "CS Building, Room 302",
+      "description": "Learn about our programs, research opportunities, and meet faculty members.",
+      "category": "Departmental",
+      "image": "https://images.unsplash.com/photo-1550439062-609e1531270e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Literature Society Poetry Slam",
+      "date": "2023-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "Student Center Cafe",
+      "description": "An evening of spoken word poetry and performances by student poets.",
+      "category": "Cultural",
+      "image": "https://learnodo-newtonic.com/wp-content/uploads/2018/07/Famous-English-Poets-Featured.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Engineering Career Fair",
+      "date": "2023-10-20",
+      "time": "10:00 AM - 03:00 PM",
+      "venue": "Engineering Atrium",
+      "description": "Connect with top employers seeking engineering talent. Bring your resume!",
+      "category": "Academic",
+      "image": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 7,
+      "name": "Soccer Tournament Finals",
+      "date": "2023-10-12",
+      "time": "04:00 PM - 06:00 PM",
+      "venue": "University Stadium",
+      "description": "Watch the final match of the intramural soccer tournament.",
+      "category": "Sports",
+      "image": "https://www.ncaa.com/_flysystem/public-s3/styles/small_16x9/public-s3/thumbnails/2023-11/stanford.png?h=c673cd1c&itok=FfLsP_0D"
+    },
+    {
+      "id": 8,
+      "name": "Business Department Alumni Mixer",
+      "date": "2023-11-10",
+      "time": "06:30 PM - 09:00 PM",
+      "venue": "Business Hall Lounge",
+      "description": "Network with successful alumni and current students in the business department.",
+      "category": "Departmental",
+      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 9,
+      "name": "Cricket",
+      "date": "2025-12-10",
+      "time": "05:30 PM - 09:00 PM",
+      "venue": "National Stadium",
+      "description": "Network with successful alumni and current students in the business department.",
+      "category": "Sports",
+      "image": "https://thumbs.dreamstime.com/b/cricket-game-action-teenagers-high-schools-88513965.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Sprinting",
+      "date": "2024-12-10",
+      "time": "05:30 PM - 09:00 PM",
+      "venue": "Race club",
+      "description": "Network with successful alumni and current students in the business department.",
+      "category": "Sports",
+      "image": "https://images.pexels.com/photos/15292660/pexels-photo-15292660/free-photo-of-group-of-men-running-on-a-track.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+    },
+    {
+      "id": 11,
+      "name": "Swimming",
+      "date": "2023-12-15",
+      "time": "10:30 PM - 09:00 AM",
+      "venue": "Aquatic Center",
+      "description": "Network with successful alumni and current students in the business department.",
+      "category": "Sports",
+      "image": "https://media.istockphoto.com/id/140469717/photo/competitive-swimming.jpg?s=612x612&w=0&k=20&c=C6FNSXOQZUkv-Cslx-DecP2-mFrZOle-XfNwQSe4sbw="
+    },
+    {
+      "id": 12,
+      "name": "Table Tennis",
+      "date": "2022-12-15",
+      "time": "10:30 PM - 09:00 AM",
+      "venue": "Sports Complex",
+      "description": "Network with successful alumni and current students in the business department.",
+      "category": "Sports",
+      "image": "https://pongfinitycup.fi/cdn/shop/files/IMG_0519.jpg?v=1738772014&width=3840"
+    },
+    {
+      "id": 13,
+      "name": "Management Sciences Department Open House",
+      "date": "2021-12-15",
+      "time": "10:30 PM - 09:00 AM",
+      "venue": "National University",
+      "description": "Network with successful alumni and current students in the management sciences department.",
+      "category": "Departmental",
+      "image": "https://www.uet.edu.pk/gallery/Management-and-sciences.jpg?__scale=w:1200,h:600,t:2,q:75"
+    },
+    {
+      "id": 14,
+      "name": "Informational Technology Department Open House",
+      "date": "2020-12-15",
+      "time": "10:30 AM - 12:00 PM",
+      "venue": "National University of Computer and Emerging Sciences",
+      "description": "Network with successful alumni and current students in the informational technology department.",
+      "category": "Departmental",
+      "image": "https://media.licdn.com/dms/image/v2/D4D22AQGnIWTaAs27MA/feedshare-shrink_800/feedshare-shrink_800/0/1699346166012?e=2147483647&v=beta&t=amKp0UpPyz55xfEVuwE7C8A202buMjGUglkDdDlOulA"
+    },
+    {
+      "id": 15,
+      "name": "BioTechnology Department Open House",
+      "date": "2021-12-15",
+      "time": "10:30 AM - 12:00 PM",
+      "venue": "LINCOLN MEDICAL AND MENTAL HEALTH CENTER",
+      "description": "Network with successful alumni and current students in the BioTechnology department.",
+      "category": "Departmental",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr8NSCZp4PxWPWV2HFs_XhJKZkZu0r1uJvUw&s"
+    },
+    {
+      "id": 16,
+      "name": "Cyber Security Department Hackathon",
+      "date": "2020-12-15",
+      "time": "10:30 AM - 12:00 PM",
+      "venue": "National University of Computer and Emerging Sciences",
+      "description": "Network with successful alumni and current students in the bio-technology department.",
+      "category": "Departmental",
+      "image": "https://static01.nyt.com/images/2015/04/12/education/edlife/20150412_HACKATHON-slide-ECXQ/20150412_HACKATHON-slide-ECXQ-superJumbo.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Book Auction And Poetry",
+      "date": "2025-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "Bradford University",
+      "description": "An evening of spoken word poetry and book auction event, performances by student poets.",
+      "category": "Cultural",
+      "image": "https://eu-assets.simpleview-europe.com/visitbradford/imageresizer/?image=%2Fdmsimgs%2FBradford_Literature_Festival_1688968399.png&action=ProductDetailProFullWidth"
+    },
+    {
+      "id": 18,
+      "name": "Theater theme night",
+      "date": "2024-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "IIT Mumbai",
+      "description": "An evening of talent showcase, performances by student poets.",
+      "category": "Cultural",
+      "image": "https://www.manipal.edu/content/dam/manipal/mu/kmc-manipal/images/galleryImage/KMCMpltrial/c6.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Cultural Food Fest",
+      "date": "2024-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "Ridge University",
+      "description": "An evening of cultural food tasting and performances by student chefs.",
+      "category": "Cultural",
+      "image": "https://cdn.forumcomm.com/dims4/default/a8177ee/2147483647/strip/true/crop/4624x3083+0+195/resize/840x560!/quality/90/?url=https%3A%2F%2Fforum-communications-production-web.s3.us-west-2.amazonaws.com%2Fbrightspot%2F2e%2F7c%2Fb3d37e634ac69e65eb3da162c4b0%2Fpxl-20241203-171400238-mp.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Sindhi Cultural Night",
+      "date": "2024-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "SMIU University",
+      "description": "An morning of sindhi culture day and performances by sindhi students.",
+      "category": "Cultural",
+      "image": "https://www.smiu.edu.pk/themes/smiu/files/new1.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Fall Undergrad research workshop",
+      "date": "2025-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "Arizona University",
+      "description": "An morning of sindhi culture day and performances by sindhi students.",
+      "category": "Academic",
+      "image": "https://research.usu.edu/ur/images/symposium-1.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Fall Undergrad research workshop",
+      "date": "2023-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "Harvard University",
+      "description": "An evening of research presentations and discussions by undergraduate students.",
+      "category": "Academic",
+      "image": "https://research.usu.edu/ur/images/symposium-1.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Engineering Student Research Showcase",
+      "date": "2023-09-30",
+      "time": "06:00 PM - 08:00 PM",
+      "venue": "Harvard University",
+      "description": "An evening of research presentations and discussions by undergraduate students.",
+      "category": "Academic",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjG4TeWL0_DAyz85Ead8bWazLxnNOQ0Keq9w&s"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+/* Sitemap Container */
+.sitemap-container {
+  min-height: 100vh;
+  background: #0f172a; /* Dark blue background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  animation: slideUp 1s ease-out; /* animate from bottom */
+}
+
+/* Wrapper */
+.sitemap-wrapper {
+  text-align: center;
+  color: white;
+  max-width: 900px;
+  width: 100%;
+}
+
+/* Title */
+.sitemap-title {
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #f97316; /* Orange */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Links Grid */
+.sitemap-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Each Link Button */
+.sitemap-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 20px;
+  background: #1e293b;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  border: 2px solid #f97316;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover Effect */
+.sitemap-link:hover {
+  background: #f97316;
+  color: white;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 20px rgba(249, 115, 22, 0.4);
+}
+
+/* Icon */
+.sitemap-icon {
+  font-size: 22px;
+}
+
+/* Text */
+.sitemap-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Animate whole container from bottom */
+@keyframes slideUp {
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,130 @@
+.event-card {
+  background: #0f172a;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin: 1rem;
+  max-width: 370px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+  border: 6px solid #8a0027;
+.event-card p{
+  color: #f97316;
+}
+}
+
+.event-card-img-container {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+}
+.event-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.event-card-category {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #c9a21d;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.4rem 1.2rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.event-card-content {
+  padding: 1.5rem 1.2rem 1.2rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.event-card-title {
+  color: #f97316;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+}
+.event-card-date-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+.event-card-date-icon {
+  background: #c9a21d;
+  color: #f97316;
+  border-radius: 50%;
+  padding: 0.3rem;
+  margin-right: 0.5rem;
+  font-size: 1.1rem;
+}
+.event-card-date {
+  background: #c9a21d;
+  color: #222;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 0.2rem 0.8rem;
+  border-radius: 12px;
+}
+.event-card-info-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.3rem;
+  color: #8a0027;
+  font-size: 1rem;
+}
+.event-card-info-icon {
+  margin-right: 0.5rem;
+}
+.event-card-desc {
+  margin: 1rem 0 1.2rem 0;
+  color: #444;
+  font-size: 1.05rem;
+}
+.event-card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.event-card-details-btn {
+  background: #fff;
+  color: #f97316;
+  border: 2px solid #8a0027;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.2s, color 0.2s;
+}
+.event-card-details-btn:hover {
+  background: #8a0027;
+  color: #fff;
+}
+.event-card-rsvp-btn {
+  background: #8a0027;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.2s, color 0.2s;
+}
+.event-card-rsvp-btn:hover {
+  background: #c9a21d;
+  color: #8a0027;
+}

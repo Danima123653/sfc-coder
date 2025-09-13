@@ -1,0 +1,175 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Annual Tech Symposium",
+      "date": "2023-10-15",
+      "year": "2023-24",
+      "category": "Technical",
+      "imageUrl": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "Students showcasing their innovative projects in technology and engineering."
+    },
+    {
+      "id": 2,
+      "name": "Cultural Fest",
+      "date": "2023-03-22",
+      "year": "2022-23",
+      "category": "Cultural",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "A vibrant celebration of diverse cultures with performances and food stalls."
+    },
+    {
+      "id": 2,
+      "name": "Holiday",
+      "date": "2023-03-22",
+      "year": "2022-23",
+      "category": "Cultural",
+      "imageUrl": "https://images.unsplash.com/photo-1707064149043-73e6eeaf1a4c?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "A vibrant celebration of diverse cultures with performances and food stalls."
+    },
+    {
+      "id": 2,
+      "name": "Cultural Fest",
+      "date": "2023-03-22",
+      "year": "2023-24",
+      "category": "Cultural",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "A vibrant celebration of diverse cultures with performances and food stalls."
+    },
+    {
+      "id": 2,
+      "name": "Holiday",
+      "date": "2023-03-22",
+      "year": "2023-24",
+      "category": "Cultural",
+      "imageUrl": "https://images.unsplash.com/photo-1707064149043-73e6eeaf1a4c?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "A vibrant celebration of diverse cultures with performances and food stalls."
+    },
+    {
+      "id": 3,
+      "name": "Inter-College Sports Tournament",
+      "date": "2023-02-10",
+      "year": "2022-23",
+      "category": "Sports",
+      "imageUrl": "https://images.unsplash.com/photo-1552667466-07770ae110d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "Annual sports competition with participants from various colleges."
+    },
+    {
+      "id": 3,
+      "name": "Fussball",
+      "date": "2023-02-10",
+      "year": "2022-23",
+      "category": "Sports",
+      "imageUrl": "https://images.unsplash.com/photo-1551112571-25b4cfa24f74?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Annual sports competition with participants from various colleges."
+    },
+    {
+      "id": 3,
+      "name": "Inter-College Sports Tournament",
+      "date": "2023-02-10",
+      "year": "2023-24",
+      "category": "Sports",
+      "imageUrl": "https://images.unsplash.com/photo-1552667466-07770ae110d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "Annual sports competition with participants from various colleges."
+    },
+    {
+      "id": 3,
+      "name": "Fussball",
+      "date": "2023-02-10",
+      "year": "2023-24",
+      "category": "Sports",
+      "imageUrl": "https://images.unsplash.com/photo-1551112571-25b4cfa24f74?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Annual sports competition with participants from various colleges."
+    },
+    {
+      "id": 3,
+      "name": "Fussball",
+      "date": "2023-02-10",
+      "year": "2022-23",
+      "category": "Sports",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1666913667082-c1fecc45275d?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "A best game"
+    },
+    {
+      "id": 3,
+      "name": "Fussball",
+      "date": "2023-02-10",
+      "year": "2021-22",
+      "category": "Sports",
+      "imageUrl": "https://images.unsplash.com/photo-1551112571-25b4cfa24f74?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Annual sports competition with participants from various colleges."
+    },
+    {
+      "id": 3,
+      "name": "Fussball",
+      "date": "2024-08-30",
+      "year": "2021-21",
+      "category": "Sports",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1666913667082-c1fecc45275d?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "A best game"
+    },
+    {
+      "id": 4,
+      "name": "Science Exhibition",
+      "date": "2022-11-05",
+      "year": "2022-23",
+      "category": "Academic",
+      "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "Exhibition of innovative science projects by students."
+    },
+    {
+      "id": 5,
+      "name": "Robotics Workshop",
+      "date": "2023-09-18",
+      "year": "2023-24",
+      "category": "Technical",
+      "imageUrl": "https://images.unsplash.com/photo-1639046380152-8603868f2e6a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Hands-on workshop on building and programming robots."
+    },
+    {
+      "id": 5,
+      "name": "Robotics Workshop",
+      "date": "2023-09-18",
+      "year": "2021-22",
+      "category": "Technical",
+      "imageUrl": "https://images.unsplash.com/photo-1639046380152-8603868f2e6a?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Hands-on workshop on building and programming robots."
+    },
+    {
+      "id": 6,
+      "name": "Music Night",
+      "date": "2022-04-12",
+      "year": "2021-22",
+      "category": "Cultural",
+      "imageUrl": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "An evening of musical performances by talented students."
+    },
+    {
+      "id": 7,
+      "name": "Coding Competition",
+      "date": "2023-01-25",
+      "year": "2022-23",
+      "category": "Technical",
+      "imageUrl": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "Intense coding challenge with participants solving algorithmic problems."
+    },
+    {
+      "id": 8,
+      "name": "Business Conclave",
+      "date": "2023-08-30",
+      "year": "2023-24",
+      "category": "Academic",
+      "imageUrl": "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80",
+      "description": "Industry leaders sharing insights on business and entrepreneurship."
+    },
+    {
+      "id": 8,
+      "name": "Speech",
+      "date": "2023-08-30",
+      "year": "2023-24",
+      "category": "Academic",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1661497336283-c4176da1078e?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "The power of voice"
+    }
+  ]
+}
